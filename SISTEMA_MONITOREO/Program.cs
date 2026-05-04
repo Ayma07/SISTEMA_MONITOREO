@@ -4,28 +4,51 @@ class Programa
 {
     static int LIMITE_TEMPERATURA = 50;
 
-    static bool ValidarTemperatura(double temp)
-{
-    if (temp < 0)
+    static double IngresarTemperatura()
     {
-        Console.WriteLine("Error: temperatura inválida");
-        return false;
+        Console.Write("Ingrese temperatura: ");
+        return double.Parse(Console.ReadLine());
     }
-    return true;
-}
-    static void MostrarEstado(double temp)
+
+    static bool ValidarTemperatura(double temp)
+    {
+        if (temp < 0)
+        {
+            Console.WriteLine("Error");
+            return false;
+        }
+        return true;
+    }
+
+    static string EvaluarTemperatura(double temp)
     {
         if (temp > LIMITE_TEMPERATURA)
-            Console.WriteLine("ALERTA: Temperatura alta");
-        else
-            Console.WriteLine("Estado normal");
+            return "ALERTA";
+
+        return "NORMAL";
+    }
+
+    static void MostrarResultado(string estado)
+    {
+        Console.WriteLine("Estado: " + estado);
     }
 
     static void Main()
     {
-        Console.Write("Ingrese temperatura: ");
-        double temperatura = double.Parse(Console.ReadLine());
+        double temperatura;
+        string estado;
 
-        MostrarEstado(temperatura);
+        // 1. Ingresar
+        temperatura = IngresarTemperatura();
+
+        // 2. Validar
+        if (ValidarTemperatura(temperatura))
+        {
+            // 3. Evaluar
+            estado = EvaluarTemperatura(temperatura);
+
+            // 4. Mostrar
+            MostrarResultado(estado);
+        }
     }
 }
