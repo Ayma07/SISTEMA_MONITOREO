@@ -20,9 +20,10 @@ class Programa
         return true;
     }
 
-    static string EvaluarTemperatura(double temp)
+    // 🔴 Método refactorizado
+    static string EvaluarTemperatura(double temp, int limite)
     {
-        if (temp > LIMITE_TEMPERATURA)
+        if (temp > limite)
             return "ALERTA";
 
         return "NORMAL";
@@ -38,16 +39,13 @@ class Programa
         double temperatura;
         string estado;
 
-        // 1. Ingresar
         temperatura = IngresarTemperatura();
 
-        // 2. Validar
         if (ValidarTemperatura(temperatura))
         {
-            // 3. Evaluar
-            estado = EvaluarTemperatura(temperatura);
+            // 🔴 Ahora pasamos el límite como argumento
+            estado = EvaluarTemperatura(temperatura, LIMITE_TEMPERATURA);
 
-            // 4. Mostrar
             MostrarResultado(estado);
         }
     }

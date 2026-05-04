@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SISTEMA_MONITOREO")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+aa65e9068d36bf7cde9a9fd05441c89b66508506")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+4951fa374d901c891a58e73371514e8a3f6e623a")]
 [assembly: System.Reflection.AssemblyProductAttribute("SISTEMA_MONITOREO")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SISTEMA_MONITOREO")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
